@@ -1,0 +1,1270 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uniformando — Guia de Colação de Grau UNILAB</title>
+  <meta name="description"
+    content="Uniformando: checklist interativo e tutorial passo a passo com os 8 documentos obrigatórios e links úteis para a colação de grau na UNILAB.">
+
+  <!-- Prevent flash of wrong theme -->
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem('unilab_colacao_theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (savedTheme === 'dark' || (!savedTheme && prefersDark)) {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) { }
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700&family=Rubik:wght@400;500&family=Source+Code+Pro:wght@500&display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block"
+    rel="stylesheet">
+
+  <style>
+    :root {
+      --color-primary: 120 0 38;
+      --color-primary-text: 120 0 38;
+      --color-on-primary: 255 255 255;
+      --color-primary-container: 159 18 57;
+      --color-on-primary-container: 255 255 255;
+
+      --color-secondary: 0 106 99;
+      --color-secondary-text: 0 106 99;
+      --color-on-secondary: 255 255 255;
+      --color-secondary-container: 153 239 229;
+      --color-on-secondary-container: 0 55 51;
+
+      --color-tertiary: 0 66 49;
+      --color-on-tertiary: 255 255 255;
+
+      --color-warning: 180 83 9;
+      --color-warning-container: 254 243 199;
+      --color-on-warning-container: 120 53 15;
+
+      --color-surface: 252 248 248;
+      --color-surface-container-lowest: 255 255 255;
+      --color-surface-container-low: 247 243 243;
+      --color-surface-container: 241 237 237;
+      --color-surface-container-high: 235 231 231;
+      --color-surface-container-highest: 229 226 226;
+
+      --color-on-surface: 28 27 28;
+      --color-surface-variant: 253 218 220;
+      --color-on-surface-variant: 89 65 67;
+      --color-outline: 140 112 114;
+      --color-outline-variant: 224 190 193;
+
+      color-scheme: light;
+    }
+
+    html.dark {
+      --color-primary: 190 18 60;
+      --color-primary-text: 251 113 133;
+      --color-on-primary: 255 255 255;
+      --color-primary-container: 225 29 72;
+      --color-on-primary-container: 255 255 255;
+
+      --color-secondary: 13 148 136;
+      --color-secondary-text: 45 212 191;
+      --color-on-secondary: 255 255 255;
+      --color-secondary-container: 17 59 56;
+      --color-on-secondary-container: 153 246 228;
+
+      --color-tertiary: 17 94 89;
+      --color-on-tertiary: 255 255 255;
+
+      --color-warning: 245 158 11;
+      --color-warning-container: 59 35 8;
+      --color-on-warning-container: 253 230 138;
+
+      --color-surface: 20 18 19;
+      --color-surface-container-lowest: 30 26 28;
+      --color-surface-container-low: 38 33 36;
+      --color-surface-container: 47 41 45;
+      --color-surface-container-high: 56 49 53;
+      --color-surface-container-highest: 66 57 62;
+
+      --color-on-surface: 245 240 241;
+      --color-surface-variant: 62 29 38;
+      --color-on-surface-variant: 214 194 196;
+      --color-outline: 158 131 134;
+      --color-outline-variant: 79 62 66;
+
+      color-scheme: dark;
+    }
+
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      *,
+      *::before,
+      *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: rgb(var(--color-surface));
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: rgb(var(--color-outline-variant));
+      border-radius: 9999px;
+    }
+  </style>
+
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            'primary': 'rgb(var(--color-primary) / <alpha-value>)',
+            'primary-text': 'rgb(var(--color-primary-text) / <alpha-value>)',
+            'on-primary': 'rgb(var(--color-on-primary) / <alpha-value>)',
+            'primary-container': 'rgb(var(--color-primary-container) / <alpha-value>)',
+            'on-primary-container': 'rgb(var(--color-on-primary-container) / <alpha-value>)',
+            'secondary': 'rgb(var(--color-secondary) / <alpha-value>)',
+            'secondary-text': 'rgb(var(--color-secondary-text) / <alpha-value>)',
+            'on-secondary': 'rgb(var(--color-on-secondary) / <alpha-value>)',
+            'secondary-container': 'rgb(var(--color-secondary-container) / <alpha-value>)',
+            'on-secondary-container': 'rgb(var(--color-on-secondary-container) / <alpha-value>)',
+            'tertiary': 'rgb(var(--color-tertiary) / <alpha-value>)',
+            'on-tertiary': 'rgb(var(--color-on-tertiary) / <alpha-value>)',
+            'warning': 'rgb(var(--color-warning) / <alpha-value>)',
+            'warning-container': 'rgb(var(--color-warning-container) / <alpha-value>)',
+            'on-warning-container': 'rgb(var(--color-on-warning-container) / <alpha-value>)',
+            'surface': 'rgb(var(--color-surface) / <alpha-value>)',
+            'surface-container-lowest': 'rgb(var(--color-surface-container-lowest) / <alpha-value>)',
+            'surface-container-low': 'rgb(var(--color-surface-container-low) / <alpha-value>)',
+            'surface-container': 'rgb(var(--color-surface-container) / <alpha-value>)',
+            'surface-container-high': 'rgb(var(--color-surface-container-high) / <alpha-value>)',
+            'surface-container-highest': 'rgb(var(--color-surface-container-highest) / <alpha-value>)',
+            'on-surface': 'rgb(var(--color-on-surface) / <alpha-value>)',
+            'surface-variant': 'rgb(var(--color-surface-variant) / <alpha-value>)',
+            'on-surface-variant': 'rgb(var(--color-on-surface-variant) / <alpha-value>)',
+            'outline': 'rgb(var(--color-outline) / <alpha-value>)',
+            'outline-variant': 'rgb(var(--color-outline-variant) / <alpha-value>)',
+          },
+          borderRadius: {
+            'sm': '8px',
+            'DEFAULT': '12px',
+            'md': '12px',
+            'lg': '16px',
+            'xl': '24px',
+            'full': '9999px',
+          },
+          spacing: {
+            'gutter-xs': '4px',
+            'gutter-sm': '8px',
+            'gutter-md': '16px',
+            'gutter-lg': '24px',
+            'gutter-xl': '32px',
+          },
+          fontFamily: {
+            'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+            'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+            'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+            'body': ['"Rubik"', 'sans-serif'],
+            'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+            'mono': ['"Source Code Pro"', 'monospace'],
+          },
+          fontSize: {
+            'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+            'display-md-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+            'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+            'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+            'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+            'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+            'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+            'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+            'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+          },
+          transitionDuration: {
+            'state-change': '120ms',
+            'surface-enter': '220ms',
+          },
+          transitionTimingFunction: {
+            'state-change': 'ease-out',
+            'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+          },
+        },
+      },
+    };
+  </script>
+</head>
+
+<body
+  class="bg-surface text-on-surface font-body min-h-screen antialiased transition-colors duration-surface-enter ease-surface-enter">
+  <div class="min-h-screen flex flex-col">
+    <!-- Top Header -->
+    <header
+      class="bg-surface-container-lowest/95 backdrop-blur border-b border-outline-variant/60 sticky top-0 z-30 transition-colors duration-surface-enter">
+      <div
+        class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg py-3 md:py-gutter-md flex flex-wrap items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-3 min-w-0">
+          <div
+            class="w-10 h-10 rounded-md bg-primary text-on-primary flex items-center justify-center shrink-0 shadow-sm">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">school</span>
+          </div>
+          <div class="min-w-0">
+            <div class="flex items-center gap-2">
+              <span class="font-title text-title-md text-on-surface truncate">Uniformando</span>
+              <span
+                class="font-mono text-mono-sm px-2 py-0.5 rounded-full bg-surface-variant text-on-surface-variant shrink-0">UNILAB</span>
+            </div>
+            <p class="font-body text-body-sm text-on-surface-variant truncate">Guia de colação de grau · 8 documentos
+              obrigatórios
+            </p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <div
+            class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-secondary-container text-on-secondary-container">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">verified</span>
+            <span class="font-label text-label-sm tabular-nums" id="header-counter">0 de 8 prontos</span>
+          </div>
+
+          <button id="btn-theme" type="button" aria-label="Alternar modo claro e escuro"
+            title="Alternar modo claro/escuro"
+            class="inline-flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-md bg-surface-container-low border border-outline-variant/80 text-on-surface font-label text-label-sm hover:bg-surface-container transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span id="theme-icon" class="material-symbols-outlined text-body-lg" aria-hidden="true">dark_mode</span>
+            <span id="theme-label" class="hidden sm:inline">Escuro</span>
+          </button>
+
+          <button id="btn-reset" type="button" title="Reiniciar marcações da lista"
+            class="inline-flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-md bg-surface-container-lowest border border-outline-variant text-primary-text font-label text-label-sm hover:bg-surface-container-low transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">restart_alt</span>
+            <span class="hidden md:inline">Reiniciar lista</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md md:px-gutter-lg py-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Hero Progress, Quick Links & Phase Stepper -->
+      <section aria-label="Resumo do progresso e atalhos"
+        class="bg-surface-container-lowest rounded-lg p-gutter-md md:p-gutter-lg border border-outline-variant/60 flex flex-col gap-gutter-lg shadow-sm">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs max-w-2xl">
+            <h1 class="font-display text-display-md-mobile md:text-display-md text-on-surface text-balance">
+              Seus 8 documentos para a colação de grau
+            </h1>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty">
+              Tudo reunido em um só lugar: marque o que já está separado e clique em qualquer item para ver o passo a
+              passo exato, os links diretos da UNILAB e as regras que costumam travar o pedido.
+            </p>
+          </div>
+
+          <div
+            class="w-full lg:w-80 bg-surface-container-low rounded-md p-gutter-md border border-outline-variant/50 flex flex-col gap-gutter-sm shrink-0">
+            <div class="flex items-baseline justify-between gap-gutter-sm">
+              <span class="font-label text-label-lg text-on-surface">Progresso geral</span>
+              <span id="progress-percent" class="font-mono text-mono-sm text-secondary-text tabular-nums">0%
+                (0/8)</span>
+            </div>
+            <div class="w-full h-2.5 bg-surface-container-highest rounded-full overflow-hidden" role="progressbar"
+              aria-valuemin="0" aria-valuemax="8" aria-valuenow="0" id="progress-bar-container">
+              <div id="progress-bar-fill"
+                class="h-full bg-secondary rounded-full transition-all duration-surface-enter ease-surface-enter"
+                style="width: 0%;"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Completion Banner (Hidden until 8/8) -->
+        <div id="completion-banner"
+          class="hidden rounded-md p-gutter-md bg-secondary-container text-on-secondary-container border border-secondary/30 flex items-start sm:items-center gap-3">
+          <span class="material-symbols-outlined text-headline-lg shrink-0" aria-hidden="true">celebration</span>
+          <div class="flex flex-col gap-0.5">
+            <p class="font-title text-title-md">Tudo pronto para protocolar sua colação de grau!</p>
+            <p class="font-body text-body-md opacity-90">Você marcou os 8 documentos obrigatórios. Faça uma última
+              revisão na nitidez dos PDFs e envie tudo conforme orientação da sua coordenação de curso.</p>
+          </div>
+        </div>
+
+        <!-- Official UNILAB Quick Links Strip -->
+        <div
+          class="bg-surface-container-low rounded-md p-3 md:p-gutter-md border border-outline-variant/50 flex flex-col gap-2.5">
+          <div class="flex items-center gap-2 text-on-surface">
+            <span class="material-symbols-outlined text-title-md text-primary-text" aria-hidden="true">hub</span>
+            <span class="font-label text-label-lg">Links úteis</span>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <a href="https://sig.unilab.edu.br" target="_blank" rel="noopener noreferrer"
+              class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-lowest border border-outline-variant/70 text-on-surface font-label text-label-sm hover:border-primary hover:text-primary-text transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-body-md text-secondary-text" aria-hidden="true">school</span>
+              SIGAA UNILAB
+              <span class="material-symbols-outlined text-body-sm opacity-70" aria-hidden="true">open_in_new</span>
+            </a>
+            <a href="https://sei.unilab.edu.br/sei/controlador_externo.php?acao=usuario_externo_enviar_cadastro&amp;acao_origem=usuario_externo_avisar_cadastro&amp;id_orgao_acesso_externo=0"
+              target="_blank" rel="noopener noreferrer"
+              class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-lowest border border-outline-variant/70 text-on-surface font-label text-label-sm hover:border-primary hover:text-primary-text transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-body-md text-secondary-text"
+                aria-hidden="true">how_to_reg</span>
+              Cadastro SEI (Externo)
+              <span class="material-symbols-outlined text-body-sm opacity-70" aria-hidden="true">open_in_new</span>
+            </a>
+            <a href="https://assinador.iti.br" target="_blank" rel="noopener noreferrer"
+              class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-lowest border border-outline-variant/70 text-on-surface font-label text-label-sm hover:border-primary hover:text-primary-text transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-body-md text-secondary-text" aria-hidden="true">draw</span>
+              Assinador GOV.BR
+              <span class="material-symbols-outlined text-body-sm opacity-70" aria-hidden="true">open_in_new</span>
+            </a>
+            <a href="https://unilab.edu.br" target="_blank" rel="noopener noreferrer"
+              class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-lowest border border-outline-variant/70 text-on-surface font-label text-label-sm hover:border-primary hover:text-primary-text transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-body-md text-secondary-text"
+                aria-hidden="true">language</span>
+              Portal UNILAB
+              <span class="material-symbols-outlined text-body-sm opacity-70" aria-hidden="true">open_in_new</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- 3-Phase Stepper -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md" id="phase-stepper" aria-label="Filtrar por fase">
+          <!-- Populated by JS -->
+        </div>
+
+        <!-- Filter Chips -->
+        <div
+          class="flex flex-wrap items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-outline-variant/40">
+          <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filtrar documentos">
+            <button type="button" data-filter="all" aria-pressed="true"
+              class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-primary text-on-primary font-label text-label-sm transition-colors duration-state-change">
+              <span>Todos (8)</span>
+            </button>
+            <button type="button" data-filter="pending" aria-pressed="false"
+              class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-surface-container-low border border-outline-variant text-on-surface-variant font-label text-label-sm hover:bg-surface-container transition-colors duration-state-change">
+              <span>Pendentes</span>
+            </button>
+            <button type="button" data-filter="done" aria-pressed="false"
+              class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-surface-container-low border border-outline-variant text-on-surface-variant font-label text-label-sm hover:bg-surface-container transition-colors duration-state-change">
+              <span>Concluídos</span>
+            </button>
+            <button type="button" data-filter="alert" aria-pressed="false"
+              title="Filtrar documentos com aviso importante" aria-label="Filtrar documentos com aviso importante"
+              class="filter-chip inline-flex items-center justify-center gap-gutter-xs px-3 py-1.5 rounded-full bg-surface-container-low border border-outline-variant text-on-surface-variant font-label text-label-sm hover:bg-surface-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">warning</span>
+            </button>
+          </div>
+          <span id="visible-count" class="font-body text-body-sm text-on-surface-variant tabular-nums">Exibindo 8
+            documentos</span>
+        </div>
+      </section>
+
+      <!-- Two-Column Split: Checklist Left (7) + Sticky Guide Panel Right (5 on Desktop) -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+        <!-- Left Column: Checklist -->
+        <div class="lg:col-span-7 flex flex-col gap-3" id="document-list" aria-label="Lista dos 8 documentos">
+          <!-- Populated by JS -->
+        </div>
+
+        <!-- Right Column: Sticky Guide Panel (Desktop) -->
+        <aside class="hidden lg:block lg:col-span-5 lg:sticky lg:top-24" aria-label="Guia passo a passo de emissão">
+          <article id="guide-panel"
+            class="bg-surface-container-lowest rounded-lg p-gutter-lg border border-outline-variant/70 shadow-sm flex flex-col gap-gutter-md">
+            <!-- Populated by JS -->
+          </article>
+        </aside>
+      </section>
+    </main>
+
+    <!-- Footer / Disclaimer -->
+    <footer class="border-t border-outline-variant/50 bg-surface-container-lowest/70 mt-gutter-lg">
+      <div
+        class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg py-gutter-lg flex flex-col gap-3 text-body-sm text-on-surface-variant">
+        <div class="rounded-md bg-surface-container-low border border-outline-variant/50 p-3 flex items-start gap-2.5">
+          <span class="material-symbols-outlined text-body-lg text-primary-text shrink-0 mt-0.5"
+            aria-hidden="true">info</span>
+          <p class="leading-relaxed">
+            <strong class="font-medium text-on-surface">Aviso legal / Fonte das informações:</strong>
+            Todo o conteúdo deste guia tem como fonte arquivos, formulários e tutoriais oficiais da <strong
+              class="font-medium text-on-surface">UNILAB</strong>. Todos os arquivos, links e e-mails aqui reunidos
+            estão disponíveis publicamente nos canais institucionais — o objetivo desta página é apenas facilitar o
+            encontro de tudo em um só lugar. Sempre confirme prazos e orientações específicas com a coordenação do seu
+            curso.
+          </p>
+        </div>
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-2">
+          <p><strong class="font-medium text-on-surface">Uniformando</strong> — projeto comunitário de apoio aos
+            formandos da <strong class="font-medium text-on-surface">UNILAB</strong>.</p>
+          <p class="font-mono text-mono-sm opacity-80">Progresso salvo localmente no navegador</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Image Lightbox Modal -->
+  <div id="lightbox"
+    class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm p-4 md:p-8 flex items-center justify-center"
+    role="dialog" aria-modal="true" aria-label="Visualização ampliada da imagem">
+    <div
+      class="relative max-w-5xl w-full bg-surface-container-lowest rounded-lg p-3 md:p-4 border border-outline-variant shadow-xl flex flex-col gap-3">
+      <div class="flex items-center justify-between gap-2">
+        <span id="lightbox-caption" class="font-label text-label-lg text-on-surface"></span>
+        <button id="lightbox-close" type="button" aria-label="Fechar visualização ampliada"
+          class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface-container text-on-surface hover:bg-surface-container-high transition-colors">
+          <span class="material-symbols-outlined" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div
+        class="overflow-auto max-h-[80vh] rounded-sm border border-outline-variant/60 bg-surface-container-low flex items-center justify-center p-2">
+        <img id="lightbox-img" src="" alt="" class="max-h-[76vh] w-auto max-w-full block object-contain">
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var STORAGE_KEY = 'unilab_colacao_8docs_v1';
+      var THEME_KEY = 'unilab_colacao_theme';
+
+      var LIBRARY_EMAILS = [
+        { label: 'DSIBIUNI (Diretoria)', email: 'dsibiuni@unilab.edu.br' },
+        { label: 'Campus das Auroras', email: 'biblioauroras@unilab.edu.br' },
+        { label: 'Campus dos Palmares', email: 'bibliopalmares@unilab.edu.br' },
+        { label: 'Campus dos Malês', email: 'bibliotecamales@unilab.edu.br' }
+      ];
+
+      var PHASES = [
+        { id: 1, title: 'Fase 1 · TCC e Biblioteca', desc: 'TCC final, ata, nada consta e depósito legal' },
+        { id: 2, title: 'Fase 2 · Formulário e Pessoais', desc: 'Solicitação regular, RG/RNM e ensino médio' },
+        { id: 3, title: 'Fase 3 · SIGAA (Integralização)', desc: 'Histórico com todas as disciplinas concluídas' }
+      ];
+
+      var DOCS = [
+        {
+          id: 1,
+          phase: 1,
+          code: '01',
+          title: 'TCC em PDF (Versão Final)',
+          summary: 'Deve ser exatamente a mesma versão que você enviou à biblioteca.',
+          source: 'Arquivo pessoal / Biblioteca',
+          sourceIcon: 'description',
+          hasAlert: true,
+          alertTitle: 'Use exatamente a versão enviada à biblioteca',
+          alertText: 'O TCC em PDF entregue na solicitação de colação de grau deve ser idêntico ao arquivo final corrigido após a banca e submetido à biblioteca, sem alterações posteriores.',
+          steps: [
+            'Confirme com seu orientador que todas as correções sugeridas pela banca foram aplicadas.',
+            'Inclua a Ficha Catalográfica gerada no SIGAA (caso seu curso/modelo exija no verso da folha de rosto).',
+            'Exporte o trabalho completo em um único arquivo PDF e guarde essa mesma versão para o Depósito Legal (item 08).'
+          ],
+          links: [
+            { label: 'Orientações de normalização (SIBIUNI)', url: 'https://unilab.edu.br/wp-content/uploads/2025/08/Manual-de-normalizacao-de-trabalhos-academicos-da-Unilab-ago-2025_compressed.pdf', icon: 'local_library' }
+          ],
+          subtasks: []
+        },
+        {
+          id: 2,
+          phase: 1,
+          code: '02',
+          title: 'Ata de Defesa do TCC em PDF',
+          summary: 'Assinada previamente via SEI (exige cadastro externo) e solicitada em PDF ao orientador.',
+          source: 'SEI UNILAB / Orientador',
+          sourceIcon: 'person_check',
+          hasAlert: true,
+          alertTitle: 'Exige cadastro e confirmação prévia no SEI',
+          alertText: 'A Ata de Defesa precisa ser assinada por você no SEI antes de gerar o PDF final. Para isso, cadastre-se como Usuário Externo no SEI e confirme o cadastro enviando Comprovante de Residência, RG e CPF.',
+          steps: [
+            'Faça seu cadastro como Usuário Externo no SEI da UNILAB usando o link direto abaixo.',
+            'Confirme e libere seu cadastro no SEI enviando a documentação exigida: Comprovante de Residência, RG e CPF.',
+            'Com o acesso liberado, assine a Ata de Defesa eletronicamente no SEI.',
+            'Peça a cópia em PDF da Ata de Defesa ao seu orientador, conferindo se a sua assinatura e a de todos os membros da banca constam no documento, e guarde uma cópia para o Depósito Legal (item 08).'
+          ],
+          links: [
+            {
+              label: 'Cadastrar Usuário Externo no SEI',
+              url: 'https://sei.unilab.edu.br/sei/controlador_externo.php?acao=usuario_externo_enviar_cadastro&acao_origem=usuario_externo_avisar_cadastro&id_orgao_acesso_externo=0',
+              icon: 'how_to_reg'
+            }
+          ],
+          subtasks: [
+            { id: '2a', label: 'Cadastro de Usuário Externo realizado no SEI' },
+            { id: '2b', label: 'Cadastro confirmado com envio de Comprovante de Residência, RG e CPF' },
+            { id: '2c', label: 'Ata de Defesa assinada no SEI (você + banca) e salva em PDF' }
+          ]
+        },
+        {
+          id: 3,
+          phase: 2,
+          code: '03',
+          title: 'Formulário de Solicitação de Colação de Grau',
+          summary: 'Regular ou Especial (urgência comprovada). Primeira folha preenchida e assinada.',
+          source: 'Formulário UNILAB / GOV.BR',
+          sourceIcon: 'edit_document',
+          hasAlert: true,
+          alertTitle: 'Assinatura colada não é aceita',
+          alertText: 'Certifique-se de que a primeira folha está totalmente preenchida e assinada. Para assinar, você pode imprimir o documento e escanear digitalmente usando uma impressora ou o seu celular, ou assinar digitalmente através do GOV.BR. Colar imagem de assinatura no PDF invalida o pedido.',
+          steps: [
+            'Baixe o formulário correspondente abaixo: use o Regular para a colação normal da turma, ou o Especial caso precise do diploma com urgência (nesse caso será necessário comprovar o motivo da urgência).',
+            'Preencha todos os campos obrigatórios da primeira folha com atenção (nome completo, matrícula, curso e dados pessoais).',
+            'Para assinar, você pode imprimir o documento e escanear digitalmente usando uma impressora ou o seu celular, ou assinar digitalmente através do GOV.BR (conta Prata ou Ouro).'
+          ],
+          links: [
+            {
+              label: 'Formulário Regular (PDF)',
+              url: 'https://unilab.edu.br/wp-content/uploads/2024/08/SECRAGI-6-Formulario-%E2%80%93-Solicitacao-de-Colacao-de-Grau-Regular-e-Expedicao-de-Diploma.pdf',
+              icon: 'description'
+            },
+            {
+              label: 'Formulário Especial — Urgência (PDF)',
+              url: 'https://unilab.edu.br/wp-content/uploads/2024/08/SECRAGI-7-Formulario-%E2%80%93-Solicitacao-de-Colacao-de-Grau-Especial-e-Expedicao-de-Diploma.pdf',
+              icon: 'priority_high'
+            },
+            { label: 'Abrir Assinador GOV.BR', url: 'https://assinador.iti.br', icon: 'draw' }
+          ],
+          subtasks: [
+            { id: '3a', label: 'Formulário correto selecionado (Regular ou Especial com comprovação de urgência)' },
+            { id: '3b', label: 'Primeira folha totalmente preenchida sem campos em branco' },
+            { id: '3c', label: 'Assinado a punho (escaneado) ou pelo GOV.BR (sem assinatura colada)' }
+          ]
+        },
+        {
+          id: 4,
+          phase: 2,
+          code: '04',
+          title: 'Cópia de Documento de Identidade (RG ou RNM)',
+          summary: 'RG para brasileiros ou RNM para estrangeiros. CNH não é aceita.',
+          source: 'Documento Pessoal',
+          sourceIcon: 'badge',
+          hasAlert: true,
+          alertTitle: 'CNH não é aceita',
+          alertText: 'Não envie a Carteira Nacional de Habilitação (CNH). Ela não possui o dado de naturalidade exigido para o registro do diploma. Envie cópia do RG (brasileiros) ou RNM (estrangeiros).',
+          steps: [
+            'Separe seu RG (para brasileiros) ou RNM — Registro Nacional Migratório (para estrangeiros).',
+            'Digitalize frente e verso em boa resolução, garantindo que número, órgão emissor, data de expedição e naturalidade estejam legíveis.',
+            'Salve frente e verso preferencialmente em um único arquivo PDF.'
+          ],
+          links: [],
+          subtasks: [
+            { id: '4a', label: 'Documento é RG ou RNM (não é CNH)' },
+            { id: '4b', label: 'Frente e verso legíveis com naturalidade visível' }
+          ]
+        },
+        {
+          id: 5,
+          phase: 2,
+          code: '05',
+          title: 'Certificado de Conclusão do Ensino Médio',
+          summary: 'Cópia da frente e do verso (ou equivalente para estrangeiros).',
+          source: 'Arquivo Pessoal / Escola',
+          sourceIcon: 'workspace_premium',
+          hasAlert: true,
+          alertTitle: 'Envie frente e verso obrigatoriamente',
+          alertText: 'Um dos motivos mais comuns de devolução é enviar apenas a frente. O verso costuma trazer carimbos, selos e registros oficiais da escola. Para estrangeiros, envie o documento equivalente.',
+          steps: [
+            'Separe seu Certificado de Conclusão do Ensino Médio (ou documento equivalente para estudantes estrangeiros).',
+            'Digitalize a frente e o verso com boa iluminação e nitidez.',
+            'Junte os dois lados em um único arquivo PDF e confira se carimbos e assinaturas estão legíveis.'
+          ],
+          links: [],
+          subtasks: [
+            { id: '5a', label: 'Cópia legível da frente do certificado' },
+            { id: '5b', label: 'Cópia legível do verso com carimbos/registros' }
+          ]
+        },
+        {
+          id: 6,
+          phase: 3,
+          code: '06',
+          title: 'Histórico com Integralização de Todas as Disciplinas',
+          summary: 'Emitido no SIGAA após todas as disciplinas, estágio e horas estarem concluídas.',
+          source: 'SIGAA UNILAB',
+          sourceIcon: 'fact_check',
+          hasAlert: false,
+          alertTitle: '',
+          alertText: '',
+          steps: [
+            'Acesse o SIGAA da UNILAB com seu login de discente.',
+            'No menu superior, acesse: Ensino > Emitir Histórico.',
+            'Abra o PDF gerado e role até o quadro de carga horária integralizada no final do documento.',
+            'Confirme se todas as disciplinas obrigatórias, optativas, TCC e atividades complementares estão com carga horária pendente zerada. Pra ter certeza, basta ver se existe FORMADO como status do seu perfil — ele precisa aparecer também no histórico emitido.'
+          ],
+          links: [
+            { label: 'Acessar SIGAA UNILAB', url: 'https://sig.unilab.edu.br', icon: 'school' }
+          ],
+          tutorialImage: 'assets/sigaa-status-formado.png',
+          tutorialPath: 'SIGAA > Dados Institucionais > Status: FORMADO (100% Integralizado)',
+          tutorialCaption: 'Exemplo no SIGAA: confira se o Status está como FORMADO e se a integralização atingiu 100% (pendências zeradas). Clique na imagem para ampliar.',
+          subtasks: [
+            { id: '6a', label: 'Status FORMADO aparece no perfil e no histórico emitido' },
+            { id: '6b', label: 'Integralização em 100% (todas as cargas horárias pendentes zeradas)' }
+          ]
+        },
+        {
+          id: 7,
+          phase: 1,
+          code: '07',
+          title: 'Declaração de Quitação da Biblioteca — DSIBIUNI (Nada Consta)',
+          summary: 'Comprova que não há livros emprestados nem pendências na biblioteca.',
+          source: 'Biblioteca · DSIBIUNI',
+          sourceIcon: 'local_library',
+          hasAlert: false,
+          alertTitle: '',
+          alertText: '',
+          steps: [
+            'Certifique-se de que devolveu todos os livros e não possui pendências ou multas na biblioteca.',
+            'Acesse o módulo Biblioteca no SIGAA para emitir o Nada Consta.',
+            'Caso prefira ou encontre erro no sistema, solicite por e-mail enviando seu nome completo e CPF para a biblioteca do seu campus (e-mails abaixo).'
+          ],
+          links: [
+            { label: 'Acessar SIGAA', url: 'https://sig.unilab.edu.br', icon: 'school' }
+          ],
+          showLibraryEmails: true,
+          subtasks: []
+        },
+        {
+          id: 8,
+          phase: 1,
+          code: '08',
+          title: 'Declaração de Depósito Legal (Biblioteca)',
+          summary: 'Declaração para Artigos, Monografias, Dissertações e Teses emitida pela Biblioteca.',
+          source: 'Biblioteca · DSIBIUNI / SIGAA',
+          sourceIcon: 'inventory_2',
+          hasAlert: true,
+          alertTitle: 'Exige envio prévio dos documentos do TCC',
+          alertText: 'A biblioteca só emite a Declaração de Depósito Legal depois que você envia os documentos do trabalho para depositotcc@unilab.edu.br (TCC final, Ata de Defesa, Termo de Autorização e, para monografia, a Ficha Catalográfica).',
+          steps: [
+            'Se ainda não tem cadastro na biblioteca, faça primeiro no SIGAA em: Biblioteca > Cadastrar para Utilizar os Serviços da Biblioteca.',
+            'Se o seu TCC for monografia, solicite a Ficha Catalográfica no SIGAA em: Biblioteca > Serviços ao Usuário > Serviços Diretos > Ficha Catalográfica. (Para artigo ou outras modalidades, a ficha pode não ser exigida.)',
+            'Baixe o Termo de Autorização e Autoria para Publicação abaixo, preencha os campos editáveis e assine.',
+            'Reúna os arquivos (TCC versão final em PDF, Ata de Defesa assinada, Termo de Autorização e a Ficha Catalográfica, quando aplicável) e envie tudo para depositotcc@unilab.edu.br para receber a Declaração de Depósito Legal.'
+          ],
+          downloads: [
+            {
+              label: 'Termo de Autorização e Autoria para Publicação (PDF)',
+              file: 'docs/TERMO-DE-AUTORIZACAO-E-AUTORIA-PARA-PUBLICACAO-2025-2.pdf',
+              desc: 'Formulário editável oficial do SIBIUNI — baixe, preencha e assine'
+            }
+          ],
+          links: [
+            { label: 'SIGAA (Cadastro e Ficha)', url: 'https://sig.unilab.edu.br', icon: 'school' }
+          ],
+          emailsTitle: 'E-mail para envio do Depósito Legal',
+          customEmails: [
+            { label: 'Depósito Legal de TCC (SIBIUNI)', email: 'depositotcc@unilab.edu.br' }
+          ],
+          tutorialImage: 'assets/sigaa-ficha-catalografica.png',
+          tutorialPath: 'Biblioteca > Cadastrar... → depois: Serviços ao Usuário > Serviços Diretos > Ficha Catalográfica',
+          tutorialCaption: 'Caminho no SIGAA UNILAB para se cadastrar na biblioteca e solicitar a Ficha Catalográfica (obrigatória para monografia). Clique na imagem para ampliar.',
+          subtasks: [
+            { id: '8a', label: 'TCC versão final em PDF (mesma versão do item 01)' },
+            { id: '8b', label: 'Ata de defesa assinada pela banca' },
+            { id: '8c', label: 'Termo de autorização de publicação preenchido e assinado' },
+            { id: '8d', label: 'Ficha catalográfica via SIGAA (obrigatória para monografia; opcional/dispensada em artigo ou outras modalidades)' }
+          ]
+        }
+      ];
+
+      var state = {
+        completed: {},
+        subtasks: {},
+        selectedId: 1,
+        filter: 'all',
+        phaseFilter: null
+      };
+
+      try {
+        var saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) {
+          var parsed = JSON.parse(saved);
+          if (parsed && typeof parsed === 'object') {
+            state.completed = parsed.completed || {};
+            state.subtasks = parsed.subtasks || {};
+            if (parsed.selectedId && DOCS.some(function (d) { return d.id === parsed.selectedId; })) {
+              state.selectedId = parsed.selectedId;
+            }
+          }
+        }
+      } catch (e) { }
+
+      function saveState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify({
+            completed: state.completed,
+            subtasks: state.subtasks,
+            selectedId: state.selectedId
+          }));
+        } catch (e) { }
+      }
+
+      /* Theme Toggle */
+      function updateThemeButton() {
+        var isDark = document.documentElement.classList.contains('dark');
+        document.getElementById('theme-icon').textContent = isDark ? 'light_mode' : 'dark_mode';
+        document.getElementById('theme-label').textContent = isDark ? 'Claro' : 'Escuro';
+      }
+
+      document.getElementById('btn-theme').addEventListener('click', function () {
+        var isDark = document.documentElement.classList.toggle('dark');
+        try {
+          localStorage.setItem(THEME_KEY, isDark ? 'dark' : 'light');
+        } catch (e) { }
+        updateThemeButton();
+      });
+      updateThemeButton();
+
+      /* Lightbox */
+      var lightbox = document.getElementById('lightbox');
+      var lightboxImg = document.getElementById('lightbox-img');
+      var lightboxCaption = document.getElementById('lightbox-caption');
+
+      function openLightbox(src, caption) {
+        lightboxImg.src = src;
+        lightboxImg.alt = caption;
+        lightboxCaption.textContent = caption;
+        lightbox.classList.remove('hidden');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeLightbox() {
+        lightbox.classList.add('hidden');
+        document.body.style.overflow = '';
+      }
+
+      document.getElementById('lightbox-close').addEventListener('click', closeLightbox);
+      lightbox.addEventListener('click', function (e) {
+        if (e.target === lightbox) closeLightbox();
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && !lightbox.classList.contains('hidden')) closeLightbox();
+      });
+
+      /* Progress */
+      function getCompletedCount() {
+        return DOCS.filter(function (d) { return !!state.completed[d.id]; }).length;
+      }
+
+      function renderProgress() {
+        var done = getCompletedCount();
+        var total = DOCS.length;
+        var pct = Math.round((done / total) * 100);
+        document.getElementById('header-counter').textContent = done + ' de ' + total + ' prontos';
+        document.getElementById('progress-percent').textContent = pct + '% (' + done + '/' + total + ')';
+        document.getElementById('progress-bar-fill').style.width = pct + '%';
+        document.getElementById('progress-bar-container').setAttribute('aria-valuenow', String(done));
+
+        var banner = document.getElementById('completion-banner');
+        if (done === total) {
+          banner.classList.remove('hidden');
+        } else {
+          banner.classList.add('hidden');
+        }
+      }
+
+      /* Phases */
+      function renderPhases() {
+        var container = document.getElementById('phase-stepper');
+        container.innerHTML = '';
+
+        PHASES.forEach(function (phase) {
+          var phaseDocs = DOCS.filter(function (d) { return d.phase === phase.id; });
+          var phaseDone = phaseDocs.filter(function (d) { return !!state.completed[d.id]; }).length;
+          var isPhaseComplete = phaseDone === phaseDocs.length;
+          var isActivePhase = state.phaseFilter === phase.id;
+
+          var btn = document.createElement('button');
+          btn.type = 'button';
+          btn.setAttribute('aria-pressed', isActivePhase ? 'true' : 'false');
+          btn.className = 'text-left rounded-md p-gutter-md border transition-colors duration-state-change ease-state-change flex flex-col gap-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary ' +
+            (isActivePhase
+              ? 'bg-surface-variant/70 border-primary'
+              : isPhaseComplete
+                ? 'bg-secondary-container/40 border-secondary/40 hover:bg-secondary-container/60'
+                : 'bg-surface-container-low border-outline-variant/60 hover:bg-surface-container');
+
+          btn.innerHTML =
+            '<div class="flex items-center justify-between gap-2 w-full">' +
+            '<span class="font-label text-label-lg text-on-surface">' + phase.title + '</span>' +
+            '<span class="font-mono text-mono-sm px-2 py-0.5 rounded-full tabular-nums shrink-0 ' +
+            (isPhaseComplete ? 'bg-secondary text-on-secondary' : 'bg-surface-container-lowest text-on-surface-variant border border-outline-variant/60') +
+            '">' + phaseDone + '/' + phaseDocs.length + '</span>' +
+            '</div>' +
+            '<p class="font-body text-body-sm text-on-surface-variant">' + phase.desc + '</p>';
+
+          btn.addEventListener('click', function () {
+            state.phaseFilter = state.phaseFilter === phase.id ? null : phase.id;
+            renderAll();
+          });
+          container.appendChild(btn);
+        });
+      }
+
+      /* Filter Chips */
+      function updateFilterChips() {
+        var chips = document.querySelectorAll('.filter-chip');
+        chips.forEach(function (chip) {
+          var active = chip.getAttribute('data-filter') === state.filter;
+          chip.setAttribute('aria-pressed', active ? 'true' : 'false');
+          if (active) {
+            chip.className = 'filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-primary text-on-primary font-label text-label-sm transition-colors duration-state-change';
+          } else {
+            chip.className = 'filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-surface-container-low border border-outline-variant text-on-surface-variant font-label text-label-sm hover:bg-surface-container transition-colors duration-state-change';
+          }
+        });
+      }
+
+      function getFilteredDocs() {
+        return DOCS.filter(function (doc) {
+          if (state.phaseFilter !== null && doc.phase !== state.phaseFilter) return false;
+          if (state.filter === 'pending') return !state.completed[doc.id];
+          if (state.filter === 'done') return !!state.completed[doc.id];
+          if (state.filter === 'alert') return doc.hasAlert;
+          return true;
+        });
+      }
+
+      /* Build Guide HTML (shared between Desktop Panel and Mobile Inline Drawer) */
+      function buildGuideInnerHtml(doc, isCompact) {
+        var isDone = !!state.completed[doc.id];
+        var phaseObj = PHASES.find(function (p) { return p.id === doc.phase; });
+        var currentIndex = DOCS.findIndex(function (d) { return d.id === doc.id; });
+        var prevDoc = currentIndex > 0 ? DOCS[currentIndex - 1] : null;
+        var nextDoc = currentIndex < DOCS.length - 1 ? DOCS[currentIndex + 1] : null;
+
+        var alertHtml = '';
+        if (doc.hasAlert) {
+          alertHtml =
+            '<div class="rounded-md p-3.5 bg-warning-container text-on-warning-container border border-warning/30 flex items-start gap-2.5">' +
+            '<span class="material-symbols-outlined text-headline-md shrink-0 mt-0.5" aria-hidden="true">error</span>' +
+            '<div class="flex flex-col gap-1">' +
+            '<p class="font-label text-label-lg">' + doc.alertTitle + '</p>' +
+            '<p class="font-body text-body-md">' + doc.alertText + '</p>' +
+            '</div>' +
+            '</div>';
+        }
+
+        var stepsHtml = doc.steps.map(function (step, idx) {
+          return '<li class="flex items-start gap-2.5">' +
+            '<span class="font-mono text-mono-sm w-6 h-6 rounded-full bg-surface-container text-on-surface flex items-center justify-center shrink-0 mt-0.5 tabular-nums border border-outline-variant/40">' + (idx + 1) + '</span>' +
+            '<span class="font-body text-body-md text-on-surface">' + step + '</span>' +
+            '</li>';
+        }).join('');
+
+        var downloadsHtml = '';
+        if (doc.downloads && doc.downloads.length > 0) {
+          var downloadCards = doc.downloads.map(function (dl) {
+            return '<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 bg-surface-container-lowest rounded-md p-3 border border-primary/30">' +
+              '<div class="flex items-start gap-2.5 min-w-0">' +
+              '<span class="material-symbols-outlined text-headline-md text-primary-text shrink-0 mt-0.5" aria-hidden="true">picture_as_pdf</span>' +
+              '<div class="min-w-0">' +
+              '<p class="font-label text-label-lg text-on-surface">' + dl.label + '</p>' +
+              (dl.desc ? '<p class="font-body text-body-sm text-on-surface-variant">' + dl.desc + '</p>' : '') +
+              '</div>' +
+              '</div>' +
+              '<div class="flex items-center gap-1.5 shrink-0">' +
+              '<a href="' + dl.file + '" download class="inline-flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-md bg-primary text-on-primary font-label text-label-sm hover:bg-primary-container transition-colors">' +
+              '<span class="material-symbols-outlined text-body-md" aria-hidden="true">download</span>' +
+              '<span>Baixar</span>' +
+              '</a>' +
+              '<a href="' + dl.file + '" target="_blank" rel="noopener noreferrer" title="Abrir PDF em nova aba" class="inline-flex items-center justify-center w-8 h-8 rounded-md bg-surface-container hover:bg-surface-container-high text-on-surface transition-colors">' +
+              '<span class="material-symbols-outlined text-body-md" aria-hidden="true">open_in_new</span>' +
+              '</a>' +
+              '</div>' +
+              '</div>';
+          }).join('');
+
+          downloadsHtml =
+            '<div class="bg-surface-variant/40 rounded-md p-3 border border-primary/25 flex flex-col gap-2">' +
+            '<div class="flex items-center gap-1.5 text-primary-text">' +
+            '<span class="material-symbols-outlined text-body-lg" aria-hidden="true">folder_zip</span>' +
+            '<span class="font-label text-label-lg">Arquivos para download direto</span>' +
+            '</div>' +
+            '<div class="flex flex-col gap-2">' + downloadCards + '</div>' +
+            '</div>';
+        }
+
+        var linksHtml = '';
+        if (doc.links && doc.links.length > 0) {
+          var linkButtons = doc.links.map(function (lnk) {
+            return '<a href="' + lnk.url + '" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md bg-secondary-container text-on-secondary-container font-label text-label-sm hover:opacity-90 transition-opacity">' +
+              '<span class="material-symbols-outlined text-body-md" aria-hidden="true">' + lnk.icon + '</span>' +
+              '<span>' + lnk.label + '</span>' +
+              '<span class="material-symbols-outlined text-body-sm opacity-80" aria-hidden="true">open_in_new</span>' +
+              '</a>';
+          }).join('');
+          linksHtml =
+            '<div class="flex flex-col gap-2">' +
+            '<h3 class="font-label text-label-sm uppercase tracking-wider text-on-surface-variant">Links diretos</h3>' +
+            '<div class="flex flex-wrap gap-2">' + linkButtons + '</div>' +
+            '</div>';
+        }
+
+        var emailsHtml = '';
+        var emailList = doc.customEmails && doc.customEmails.length > 0
+          ? doc.customEmails
+          : (doc.showLibraryEmails ? LIBRARY_EMAILS : null);
+        if (emailList) {
+          var emailTitle = doc.emailsTitle || 'E-mails das Bibliotecas UNILAB';
+          var emailRows = emailList.map(function (item) {
+            return '<div class="flex items-center justify-between gap-2 bg-surface-container-lowest rounded-sm px-2.5 py-1.5 border border-outline-variant/50">' +
+              '<div class="min-w-0">' +
+              '<p class="font-label text-label-sm text-on-surface truncate">' + item.label + '</p>' +
+              '<p class="font-mono text-mono-sm text-on-surface-variant truncate">' + item.email + '</p>' +
+              '</div>' +
+              '<button type="button" data-copy-email="' + item.email + '" class="btn-copy-email inline-flex items-center gap-1 px-2.5 py-1 rounded-sm bg-surface-container hover:bg-surface-container-high text-on-surface font-label text-label-sm shrink-0 transition-colors">' +
+              '<span class="material-symbols-outlined text-body-sm" aria-hidden="true">content_copy</span>' +
+              '<span class="copy-text">Copiar</span>' +
+              '</button>' +
+              '</div>';
+          }).join('');
+
+          emailsHtml =
+            '<div class="bg-surface-container-low rounded-md p-3 border border-outline-variant/60 flex flex-col gap-2">' +
+            '<div class="flex items-center gap-1.5 text-on-surface">' +
+            '<span class="material-symbols-outlined text-body-lg text-primary-text" aria-hidden="true">mail</span>' +
+            '<span class="font-label text-label-lg">' + emailTitle + '</span>' +
+            '</div>' +
+            '<div class="grid grid-cols-1 gap-1.5">' + emailRows + '</div>' +
+            '</div>';
+        }
+
+        var tutorialHtml = '';
+        if (doc.tutorialImage) {
+          tutorialHtml =
+            '<figure class="bg-surface-container-low rounded-md p-3 border border-outline-variant/60 flex flex-col gap-2">' +
+            '<div class="flex items-start gap-1.5 text-primary-text">' +
+            '<span class="material-symbols-outlined text-body-lg shrink-0 mt-0.5" aria-hidden="true">alt_route</span>' +
+            '<span class="font-mono text-mono-sm break-words">' + doc.tutorialPath + '</span>' +
+            '</div>' +
+            '<button type="button" data-zoom-img="' + doc.tutorialImage + '" data-zoom-caption="' + doc.tutorialCaption + '" class="btn-zoom-img group relative block w-full overflow-hidden rounded-sm border border-outline-variant/60 bg-surface-container-lowest focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">' +
+            '<img src="' + doc.tutorialImage + '" alt="' + doc.tutorialCaption + '" class="max-h-80 w-auto max-w-full mx-auto block object-contain group-hover:scale-[1.01] transition-transform duration-surface-enter">' +
+            '<span class="absolute bottom-2 right-2 inline-flex items-center gap-1 px-2 py-1 rounded-full bg-black/75 text-white font-label text-label-sm">' +
+            '<span class="material-symbols-outlined text-body-sm" aria-hidden="true">zoom_in</span> Ampliar' +
+            '</span>' +
+            '</button>' +
+            '<figcaption class="font-body text-body-sm text-on-surface-variant">' + doc.tutorialCaption + '</figcaption>' +
+            '</figure>';
+        }
+
+        var subtasksHtml = '';
+        if (doc.subtasks && doc.subtasks.length > 0) {
+          var itemsHtml = doc.subtasks.map(function (st) {
+            var checked = !!state.subtasks[st.id];
+            return '<label class="flex items-start gap-2.5 cursor-pointer">' +
+              '<input type="checkbox" data-subtask="' + st.id + '" ' + (checked ? 'checked' : '') + ' class="subtask-cb w-4 h-4 mt-1 rounded-sm border-outline bg-surface-container-lowest text-secondary focus:ring-secondary cursor-pointer shrink-0">' +
+              '<span class="font-body text-body-md text-on-surface ' + (checked ? 'line-through opacity-70' : '') + '">' + st.label + '</span>' +
+              '</label>';
+          }).join('');
+
+          subtasksHtml =
+            '<fieldset class="flex flex-col gap-2.5 bg-surface-container-low p-3.5 rounded-md border border-outline-variant/60">' +
+            '<legend class="font-label text-label-lg text-on-surface px-1">Conferência rápida deste documento</legend>' +
+            itemsHtml +
+            '</fieldset>';
+        }
+
+        var headerHtml = isCompact ? '' :
+          '<header class="flex flex-col gap-2 pb-gutter-md border-b border-outline-variant/50">' +
+          '<div class="flex items-center justify-between gap-2">' +
+          '<span class="font-label text-label-sm px-2.5 py-1 rounded-full bg-surface-variant text-on-surface-variant">Documento ' + doc.code + ' · ' + phaseObj.title.split(' · ')[0] + '</span>' +
+          '<span class="font-label text-label-sm px-2.5 py-1 rounded-full ' + (isDone ? 'bg-secondary-container text-on-secondary-container' : 'bg-surface-container text-on-surface-variant') + '">' + (isDone ? 'Pronto' : 'Pendente') + '</span>' +
+          '</div>' +
+          '<h2 class="font-headline text-headline-md text-on-surface text-balance">' + doc.title + '</h2>' +
+          '<div class="flex items-center gap-1.5 text-on-surface-variant">' +
+          '<span class="material-symbols-outlined text-body-md" aria-hidden="true">' + doc.sourceIcon + '</span>' +
+          '<span class="font-body text-body-sm">Onde obter: <strong class="font-medium text-on-surface">' + doc.source + '</strong></span>' +
+          '</div>' +
+          '</header>';
+
+        var navHtml = isCompact ? '' :
+          '<div class="grid grid-cols-2 gap-2">' +
+          '<button type="button" data-nav-doc="' + (prevDoc ? prevDoc.id : '') + '" ' + (prevDoc ? '' : 'disabled') + ' class="btn-nav-doc inline-flex items-center justify-center gap-1 px-3 py-2 rounded-md border border-outline-variant/70 bg-surface-container-low text-on-surface font-label text-label-sm hover:bg-surface-container disabled:opacity-40 disabled:pointer-events-none transition-colors">' +
+          '<span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_back</span> Anterior' +
+          '</button>' +
+          '<button type="button" data-nav-doc="' + (nextDoc ? nextDoc.id : '') + '" ' + (nextDoc ? '' : 'disabled') + ' class="btn-nav-doc inline-flex items-center justify-center gap-1 px-3 py-2 rounded-md border border-outline-variant/70 bg-surface-container-low text-on-surface font-label text-label-sm hover:bg-surface-container disabled:opacity-40 disabled:pointer-events-none transition-colors">' +
+          'Próximo <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>' +
+          '</button>' +
+          '</div>';
+
+        return headerHtml +
+          alertHtml +
+          '<div class="flex flex-col gap-2.5">' +
+          '<h3 class="font-label text-label-lg text-on-surface">Como emitir passo a passo</h3>' +
+          '<ol class="flex flex-col gap-2.5">' + stepsHtml + '</ol>' +
+          '</div>' +
+          downloadsHtml +
+          linksHtml +
+          tutorialHtml +
+          emailsHtml +
+          subtasksHtml +
+          '<footer class="pt-3 border-t border-outline-variant/50 flex flex-col gap-2.5">' +
+          '<button type="button" data-toggle-doc="' + doc.id + '" class="btn-toggle-doc w-full inline-flex items-center justify-center gap-2 px-gutter-lg py-2.5 rounded-md ' +
+          (isDone
+            ? 'bg-secondary text-on-secondary hover:bg-tertiary'
+            : 'bg-primary text-on-primary hover:bg-primary-container') +
+          ' font-label text-label-lg transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface">' +
+          '<span class="material-symbols-outlined text-title-md" aria-hidden="true">' + (isDone ? 'check_circle' : 'task_alt') + '</span>' +
+          '<span>' + (isDone ? 'Documento pronto (desmarcar)' : 'Marcar documento como pronto') + '</span>' +
+          '</button>' +
+          navHtml +
+          '</footer>';
+      }
+
+      function bindGuideEvents(container) {
+        container.querySelectorAll('.btn-toggle-doc').forEach(function (btn) {
+          btn.addEventListener('click', function (e) {
+            e.stopPropagation();
+            var id = Number(btn.getAttribute('data-toggle-doc'));
+            state.completed[id] = !state.completed[id];
+            saveState();
+            renderAll();
+          });
+        });
+
+        container.querySelectorAll('.btn-nav-doc').forEach(function (btn) {
+          btn.addEventListener('click', function (e) {
+            e.stopPropagation();
+            var targetId = Number(btn.getAttribute('data-nav-doc'));
+            if (targetId) {
+              state.selectedId = targetId;
+              saveState();
+              renderList();
+              renderGuide();
+            }
+          });
+        });
+
+        container.querySelectorAll('.subtask-cb').forEach(function (cb) {
+          cb.addEventListener('click', function (e) { e.stopPropagation(); });
+          cb.addEventListener('change', function (e) {
+            e.stopPropagation();
+            var sid = cb.getAttribute('data-subtask');
+            state.subtasks[sid] = cb.checked;
+            saveState();
+            renderList();
+            renderGuide();
+          });
+        });
+
+        container.querySelectorAll('.btn-zoom-img').forEach(function (btn) {
+          btn.addEventListener('click', function (e) {
+            e.stopPropagation();
+            openLightbox(btn.getAttribute('data-zoom-img'), btn.getAttribute('data-zoom-caption'));
+          });
+        });
+
+        container.querySelectorAll('.btn-copy-email').forEach(function (btn) {
+          btn.addEventListener('click', function (e) {
+            e.stopPropagation();
+            var email = btn.getAttribute('data-copy-email');
+            var labelEl = btn.querySelector('.copy-text');
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              navigator.clipboard.writeText(email).then(function () {
+                labelEl.textContent = 'Copiado!';
+                setTimeout(function () { labelEl.textContent = 'Copiar'; }, 1600);
+              }).catch(function () {
+                window.prompt('Copie o e-mail:', email);
+              });
+            } else {
+              window.prompt('Copie o e-mail:', email);
+            }
+          });
+        });
+      }
+
+      /* Render List */
+      function renderList() {
+        var list = document.getElementById('document-list');
+        list.innerHTML = '';
+        var filtered = getFilteredDocs();
+
+        document.getElementById('visible-count').textContent =
+          'Exibindo ' + filtered.length + (filtered.length === 1 ? ' documento' : ' documentos');
+
+        if (filtered.length === 0) {
+          list.innerHTML =
+            '<div class="bg-surface-container-lowest rounded-lg p-gutter-xl border border-outline-variant/60 text-center flex flex-col items-center gap-2">' +
+            '<span class="material-symbols-outlined text-headline-lg text-on-surface-variant" aria-hidden="true">task_alt</span>' +
+            '<p class="font-title text-title-md text-on-surface">Nenhum documento neste filtro</p>' +
+            '<p class="font-body text-body-md text-on-surface-variant">Limpe o filtro de fase ou status para ver os 8 documentos novamente.</p>' +
+            '</div>';
+          return;
+        }
+
+        filtered.forEach(function (doc) {
+          var isDone = !!state.completed[doc.id];
+          var isSelected = state.selectedId === doc.id;
+
+          var wrapper = document.createElement('div');
+          wrapper.className = 'rounded-lg border transition-colors duration-state-change ease-state-change overflow-hidden ' +
+            (isSelected
+              ? 'bg-surface-container-lowest border-primary shadow-sm ring-1 ring-primary/20'
+              : 'bg-surface-container-lowest border-outline-variant/70 hover:border-primary/50');
+
+          var card = document.createElement('div');
+          card.className = 'p-gutter-md flex items-start gap-3.5 cursor-pointer';
+
+          var labelWrap = document.createElement('label');
+          labelWrap.className = 'pt-0.5 cursor-pointer shrink-0';
+          labelWrap.addEventListener('click', function (e) { e.stopPropagation(); });
+
+          var cb = document.createElement('input');
+          cb.type = 'checkbox';
+          cb.checked = isDone;
+          cb.setAttribute('aria-label', 'Marcar ' + doc.title + ' como pronto');
+          cb.className = 'w-5 h-5 rounded-sm border-outline bg-surface-container-lowest text-secondary focus:ring-secondary cursor-pointer';
+          cb.addEventListener('change', function () {
+            state.completed[doc.id] = cb.checked;
+            saveState();
+            renderAll();
+          });
+          labelWrap.appendChild(cb);
+
+          var body = document.createElement('div');
+          body.className = 'flex-1 min-w-0 flex flex-col gap-1.5';
+
+          var topRow = document.createElement('div');
+          topRow.className = 'flex flex-wrap items-start justify-between gap-2';
+
+          var titleGroup = document.createElement('div');
+          titleGroup.className = 'flex items-baseline gap-2 min-w-0 flex-1';
+          titleGroup.innerHTML =
+            '<span class="font-mono text-mono-sm text-primary-text tabular-nums shrink-0">' + doc.code + '</span>' +
+            '<h3 class="font-title text-title-md text-on-surface ' + (isDone ? 'line-through opacity-65' : '') + '">' + doc.title + '</h3>';
+
+          var statusPill = document.createElement('span');
+          statusPill.className = 'font-label text-label-sm px-2.5 py-0.5 rounded-full shrink-0 ' +
+            (isDone ? 'bg-secondary-container text-on-secondary-container' : 'bg-surface-container text-on-surface-variant');
+          statusPill.textContent = isDone ? 'Pronto' : 'Pendente';
+
+          topRow.appendChild(titleGroup);
+          topRow.appendChild(statusPill);
+
+          var summary = document.createElement('p');
+          summary.className = 'font-body text-body-md text-on-surface-variant';
+          summary.textContent = doc.summary;
+
+          var metaRow = document.createElement('div');
+          metaRow.className = 'flex flex-wrap items-center justify-between gap-2 pt-1';
+
+          var badges = document.createElement('div');
+          badges.className = 'flex flex-wrap items-center gap-1.5';
+          badges.innerHTML =
+            '<span class="inline-flex items-center gap-1 font-label text-label-sm px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant">' +
+            '<span class="material-symbols-outlined text-body-md" aria-hidden="true">' + doc.sourceIcon + '</span>' +
+            doc.source +
+            '</span>';
+
+          if (doc.hasAlert) {
+            badges.innerHTML +=
+              '<span title="Atenção: verifique o aviso neste item" aria-label="Atenção" class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-warning-container text-on-warning-container">' +
+              '<span class="material-symbols-outlined text-body-md" aria-hidden="true">warning</span>' +
+              '</span>';
+          }
+
+          var guideHint = document.createElement('span');
+          guideHint.className = 'font-label text-label-sm inline-flex items-center gap-1 ' + (isSelected ? 'text-primary-text' : 'text-on-surface-variant');
+          guideHint.innerHTML = (isSelected ? 'Guia aberto' : 'Ver como emitir') +
+            ' <span class="material-symbols-outlined text-body-md" aria-hidden="true">' + (isSelected ? 'expand_less' : 'arrow_forward') + '</span>';
+
+          metaRow.appendChild(badges);
+          metaRow.appendChild(guideHint);
+
+          body.appendChild(topRow);
+          body.appendChild(summary);
+          body.appendChild(metaRow);
+
+          card.appendChild(labelWrap);
+          card.appendChild(body);
+
+          card.addEventListener('click', function () {
+            state.selectedId = doc.id;
+            saveState();
+            renderList();
+            renderGuide();
+          });
+
+          wrapper.appendChild(card);
+
+          /* Mobile Inline Expandable Guide (< lg) */
+          if (isSelected) {
+            var mobileGuide = document.createElement('div');
+            mobileGuide.className = 'lg:hidden border-t border-outline-variant/50 bg-surface-container-low/40 p-gutter-md flex flex-col gap-gutter-md';
+            mobileGuide.innerHTML = buildGuideInnerHtml(doc, true);
+            bindGuideEvents(mobileGuide);
+            wrapper.appendChild(mobileGuide);
+          }
+
+          list.appendChild(wrapper);
+        });
+      }
+
+      /* Render Desktop Sticky Guide Panel */
+      function renderGuide() {
+        var panel = document.getElementById('guide-panel');
+        var doc = DOCS.find(function (d) { return d.id === state.selectedId; }) || DOCS[0];
+        panel.innerHTML = buildGuideInnerHtml(doc, false);
+        bindGuideEvents(panel);
+      }
+
+      function renderAll() {
+        renderProgress();
+        renderPhases();
+        updateFilterChips();
+        renderList();
+        renderGuide();
+      }
+
+      document.querySelectorAll('.filter-chip').forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          state.filter = chip.getAttribute('data-filter');
+          updateFilterChips();
+          renderList();
+        });
+      });
+
+      document.getElementById('btn-reset').addEventListener('click', function () {
+        if (getCompletedCount() > 0 && !window.confirm('Deseja desmarcar todos os documentos e reiniciar seu checklist?')) {
+          return;
+        }
+        state.completed = {};
+        state.subtasks = {};
+        state.filter = 'all';
+        state.phaseFilter = null;
+        saveState();
+        renderAll();
+      });
+
+      renderAll();
+    })();
+  </script>
+</body>
+
+</html>
